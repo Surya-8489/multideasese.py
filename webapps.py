@@ -5,9 +5,9 @@ import pickle
 
 
 from streamlit_option_menu import option_menu
-diabetes_loaded_model=pickle.load(open('E:/streamlitex/streamlitoption2/dia_trainedmodel.sav','rb'))
+diabetes_loaded_model=pickle.load(open('dia_trainedmodel.sav','rb'))
 
-breast_loaded_model=pickle.load(open('E:/streamlitex/streamlitoption2/breast_trained_model','rb'))
+breast_loaded_model=pickle.load(open('breast_trained_model','rb'))
 
 with st.sidebar:
     selected=option_menu('Multi deasease prediction',['Diabetes prediciton','Breast cancer prediciton'],default_index=0)
@@ -108,5 +108,6 @@ if (selected=='Breast cancer prediciton'):
 
       else:
          prediction='malignant'
+
 
       st.success(prediction)
